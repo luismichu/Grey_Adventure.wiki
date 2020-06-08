@@ -11,9 +11,9 @@ Lots of fun packed into a 27 MB jar.
 [Download](https://github.com/luismichu/Grey_Adventure/releases/download/v1.0/Grey.Adventure.jar)
 
 # Requirements
-Windows 10. Earlier versions should work but they are untested.<br>
-Java 7 or newer is required to be installed.<br>
-CPU, GPU, a screen, mouse and keyboard, speakers... You know, any computer from the last decade can run this game.
+* Windows 10. Earlier versions should work but they are untested.<br>
+* Java 7 or newer is required to be installed.<br>
+* CPU, GPU, a screen, mouse and keyboard, speakers... You know, any computer from the last decade can run this game.
 
 # Installation Usage
 There is no installation needed, just download and run.<br>
